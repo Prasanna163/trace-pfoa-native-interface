@@ -22,6 +22,9 @@ for i, mn in enumerate(MEM):
 ax.axhspan(min(K0.values()) * 1e4, max(K0.values()) * 1e4, color="#9CA3AF", alpha=0.3, lw=0, label="$K_0$")
 ax.plot([0.5, 10, 100], [2.3, 18.7, 72.6], "o", color=C_DAT, label="measured (Buckley et al.)")
 ax.set(xscale="log", yscale="log", xlabel="NaCl (mM)", ylabel="$k'$ (µm)"); ax.legend(loc="lower right")
+from matplotlib.ticker import LogLocator, FuncFormatter, NullFormatter
+for _a in (ax.xaxis, ax.yaxis):
+    _a.set_major_locator(LogLocator(base=10, subs=(1.0, 2.0, 5.0))); _a.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}")); _a.set_minor_formatter(NullFormatter())
 fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig_foam_buckley_min.pdf")); plt.close(fig)
 # Vo band: leachate (pH 7.8) / 0.5 mM NaCl (pH 5.6-7.8)
 na_vo, ca_vo = 1215.6 / 22.99 + 577.2 / 39.10, 86.5 / 40.08 + 55.0 / 24.31
@@ -44,7 +47,7 @@ for j, (a, b, lab) in enumerate(keys):
     ax.bar(j + 0.2, g, 0.36, color=C_OH, alpha=0.85, yerr=[[g - r.min()], [r.max() - g]], capsize=2, label="minimal model" if j == 0 else None)
     print(f"BV {lab}: measured {BV[a][2]/BV[b][2]:.2f}, model {r.min():.2f}-{r.max():.2f}")
 r0 = vals["N2"] / vals["N1"]
-ax.set_yscale("log"); ax.set_xticks(x, [k[2] for k in keys]); ax.set_ylabel("ratio of $K$"); ax.axhline(1, color="#9CA3AF", lw=0.5); ax.legend(loc="upper right")
+ax.set_yscale("log"); ax.set_xticks(x, [k[2] for k in keys]); ax.set_ylabel("ratio of $K$"); ax.axhline(1, color="#9CA3AF", lw=0.5); ax.set_ylim(0.08, 300); ax.legend(loc="upper left", ncol=2)
 fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig_foam_bv_min.pdf")); plt.close(fig)
 # Vo panel with the minimal-model band
 sp = ["PFHxS", "PFOA", "6:2 FTS", "PFOS", "PFBS"]

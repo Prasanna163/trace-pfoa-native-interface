@@ -129,7 +129,7 @@ Pm = np.array([np.sqrt(l * h) for _, _, l, h, _ in PTS]); Mm = np.array([m for _
 lr = np.corrcoef(np.log10(Pm), np.log10(Mm))[0, 1]; rm = np.sqrt(np.mean((np.log10(Pm) - np.log10(Mm)) ** 2))
 print(f"K parity n {len(Pm)} r(log) {lr:.3f} factor {10**rm:.2f}")
 a.axhspan(K0and := min(K0.values()) * 1e4, max(K0.values()) * 1e4, color="#E5E7EB", lw=0)
-a.text(1.1, max(K0.values()) * 1e4 * 1.08, "$K_0$ (ceiling for a negative surface)", fontsize=6.5, color="#4B5563")
+a.text(380, 5.5, "grey band: $K_0$, the ceiling\nfor a negative surface", fontsize=6.5, color="#4B5563", ha="right", va="center")
 a.plot([1, 400], [1, 400], color="#9CA3AF", lw=0.8)
 a.set(xscale="log", yscale="log", xlim=(1, 400), ylim=(0.7, 400), xlabel="measured $K$ (µm)", ylabel="model $K$ (µm)")
 a.text(0.97, 0.04, f"r(log) = {lr:.2f}, typical factor {10**rm:.1f}", transform=a.transAxes, ha="right", fontsize=7)
