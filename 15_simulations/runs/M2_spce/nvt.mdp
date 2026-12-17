@@ -1,0 +1,21 @@
+; short NVT equilibration of the slab (100 ps), 298.15 K
+integrator      = md
+dt              = 0.002
+nsteps          = 100000
+nstxout-compressed = 5000
+nstenergy       = 500
+nstlog          = 5000
+cutoff-scheme   = Verlet
+coulombtype     = PME
+rcoulomb        = 1.2
+vdwtype         = PME
+rvdw            = 1.2
+DispCorr        = no          ; homogeneous-fluid tail correction is wrong at an interface
+pbc             = xyz
+tcoupl          = v-rescale
+tc-grps         = System
+tau-t           = 0.5
+ref-t           = 298.15
+constraints     = h-bonds
+gen-vel         = yes
+gen-temp        = 298.15

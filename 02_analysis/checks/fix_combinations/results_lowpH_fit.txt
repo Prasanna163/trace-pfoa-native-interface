@@ -1,0 +1,26 @@
+
+Gamma_m 2.47, protonation 'intrinsic' (pKa_s 2.2)
+  E1 Creux               a = +1.989  chi2   128.3  RMSE (mN/m) 1.6 / 9.3 / 4.9   leave-one-set-out a: +1.99, +1.99, +1.99
+  E2 Yang                a = +1.942  chi2   108.7  RMSE (mN/m) 1.6 / 8.2 / 4.5   leave-one-set-out a: +1.99, +1.87, +1.94
+  E3 Takahashi+Najafi    a = +1.928  chi2   108.0  RMSE (mN/m) 1.6 / 8.1 / 4.5   leave-one-set-out a: +1.99, +1.85, +1.92
+  E4 all labs            a = +1.989  chi2   112.3  RMSE (mN/m) 1.5 / 8.5 / 4.6   leave-one-set-out a: +1.99, +1.98, +1.99
+
+Gamma_m 2.47, protonation 'apparent' (pKa_s 2.2)
+  E1 Creux               a = +1.989  chi2  3570.2  RMSE (mN/m) 15.1 / 18.5 / 30.0   leave-one-set-out a: +1.99, +1.99, +1.99
+  E2 Yang                a = +1.989  chi2  3480.8  RMSE (mN/m) 14.9 / 18.4 / 29.4   leave-one-set-out a: +1.99, +1.99, +1.99
+  E3 Takahashi+Najafi    a = +1.989  chi2  3453.4  RMSE (mN/m) 14.8 / 18.3 / 29.2   leave-one-set-out a: +1.99, +1.99, +1.99
+  E4 all labs            a = +1.989  chi2  3496.1  RMSE (mN/m) 14.9 / 18.4 / 29.6   leave-one-set-out a: +1.99, +1.99, +1.99
+
+Gamma_m 2.63, protonation 'intrinsic' (pKa_s 2.2)
+  E1 Creux               a = +1.990  chi2   123.1  RMSE (mN/m) 1.7 / 9.0 / 3.8   leave-one-set-out a: +1.99, +1.86, +1.99
+  E2 Yang                a = +1.965  chi2   116.0  RMSE (mN/m) 2.0 / 7.8 / 3.7   leave-one-set-out a: +1.99, +1.68, +1.97
+  E3 Takahashi+Najafi    a = +1.948  chi2   116.4  RMSE (mN/m) 2.0 / 7.8 / 3.7   leave-one-set-out a: +1.99, +1.65, +1.95
+  E4 all labs            a = +1.989  chi2   119.1  RMSE (mN/m) 1.8 / 8.5 / 3.7   leave-one-set-out a: +1.99, +1.77, +1.99
+
+Gamma_m 2.63, protonation 'apparent' (pKa_s 2.2)
+  E1 Creux               a = +1.989  chi2  3577.6  RMSE (mN/m) 15.1 / 18.5 / 30.0   leave-one-set-out a: +1.99, +1.99, +1.99
+  E2 Yang                a = +1.989  chi2  3488.6  RMSE (mN/m) 14.9 / 18.4 / 29.4   leave-one-set-out a: +1.99, +1.99, +1.99
+  E3 Takahashi+Najafi    a = +1.989  chi2  3461.3  RMSE (mN/m) 14.9 / 18.3 / 29.2   leave-one-set-out a: +1.99, +1.99, +1.99
+  E4 all labs            a = +1.989  chi2  3503.8  RMSE (mN/m) 14.9 / 18.4 / 29.5   leave-one-set-out a: +1.99, +1.99, +1.99
+
+MAIN (Gamma_m 2.47, intrinsic): a = +1.96 (members +1.93 to +1.99)

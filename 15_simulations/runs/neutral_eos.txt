@@ -1,0 +1,3 @@
+water reference C00: gamma 68.77 +- 0.31 mN/m
+job  Gamma(umol/m2)  gamma(mN/m)  Pi(mN/m)  err
+fewer than 3 runs done: no fit

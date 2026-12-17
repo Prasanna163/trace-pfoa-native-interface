@@ -1,0 +1,77 @@
+FIT of a_Na on Le 2022 panel A only (RMSE in mN/m over its 46 points, member range)
+  a_Na = -0.65:  RMSE 14.54-15.28
+  a_Na = +0.00:  RMSE 12.71-13.56
+  a_Na = +0.50:  RMSE 10.95-11.89
+  a_Na = +1.00:  RMSE 8.95-9.95
+  a_Na = +1.25:  RMSE 7.87-8.89
+  a_Na = +1.50:  RMSE 6.75-7.79
+  a_Na = +1.75:  RMSE 5.61-6.66
+  a_Na = +2.00:  RMSE 4.46-5.51
+  a_Na = +1.80:  RMSE 5.38-6.43
+  a_Na = +1.90:  RMSE 4.92-5.97
+  a_Na = +2.00:  RMSE 4.46-5.51
+  a_Na = +2.10:  RMSE 4.08-5.12
+  a_Na = +2.20:  RMSE 3.62-4.65
+  best a_Na = +2.20 (MD value -0.65; MD Ca value +2.12)
+============================================================================================================================================
+HELD-OUT TESTS with the fitted a_Na (Le A is the training set; everything else held out)
+============================================================================================================================================
+Pi = gamma0(lab) - gamma.  'lgC10': log10 of the PFOA concentration (M) where Pi reaches 10 mN/m (measured vs model, member range);
+'shift' = model lgC10 - measured lgC10 (negative = model adsorbs too strongly; positive = too weakly).  RMSE over the measured points.
+
+--- V2 + Kh15 + KNa0.82, a_Na fitted +2.20
+condition                                            meas lgC10     model lgC10           shift     RMSE mN/m   Pi at top C: meas / model
+Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM                      -2.89  -2.54 to -2.51  +0.35 to +0.38       4.6-5.1   21.4 / 16.2-17.1
+Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM                     -3.91  -3.69 to -3.59  +0.22 to +0.31       2.2-3.8   33.0 / 27.8-29.8
+Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM                    -4.09  -3.93 to -3.84  +0.16 to +0.25       2.4-3.5   37.2 / 31.8-33.2
+Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM                    -4.46  -4.17 to -4.08  +0.29 to +0.38       4.1-5.1   43.3 / 35.3-36.7
+Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM                    -4.45  -4.31 to -4.22  +0.14 to +0.23       3.0-4.0   42.2 / 35.6-37.0
+Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM                    -4.67  -4.51 to -4.40  +0.16 to +0.27       4.8-6.1   45.0 / 35.4-37.0
+Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM                      -3.72  -3.64 to -3.58  +0.08 to +0.14       1.7-1.8   23.4 / 22.9-24.3
+Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM                      -3.94  -4.07 to -3.99  -0.13 to -0.05       0.6-1.4   25.6 / 25.8-27.1
+Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM                     -4.31  -4.46 to -4.37  -0.15 to -0.06       1.0-1.5   26.2 / 26.1-27.3
+Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM                    -4.65  -4.87 to -4.77  -0.22 to -0.12       1.4-2.2   32.9 / 32.1-33.3
+Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM                    -3.85  -3.92 to -3.83  -0.06 to +0.02       0.7-0.9   22.6 / 22.4-23.6
+Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM                     -4.20  -4.34 to -4.26  -0.14 to -0.05       0.8-1.6   29.3 / 28.5-30.1
+Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM                   -4.57  -4.70 to -4.60  -0.13 to -0.03       0.8-1.6   30.6 / 29.3-31.0
+Alraigi: PFOA acid, DI                                    -3.48  -2.37 to -2.35  +1.10 to +1.13     14.8-15.1   34.2 / 4.8-5.3
+Alraigi: PFOA acid, 0.06 M NaCl                           -4.10  -3.73 to -3.64  +0.37 to +0.47       6.3-7.8   37.4 / 24.2-26.2
+Alraigi: PFOA acid, 0.06 M CaCl2                          -4.72  -4.67 to -4.60  +0.05 to +0.12       3.4-4.1   43.8 / 36.9-37.9
+Zhou: PFOA acid 0.4 mM, none                                                                                    Pi(0.4 mM) 19.4 / 1.0-1.1
+Zhou: PFOA acid 0.4 mM, 100 mM NaCl                                                                             Pi(0.4 mM) 22.9 / 16.5-17.9
+Zhou: PFOA acid 0.4 mM, 10 mM CaCl2                                                                             Pi(0.4 mM) 28.5 / 24.0-25.2
+Zhou: PFOA acid 0.4 mM, 100 mM CaCl2                                                                            Pi(0.4 mM) 34.2 / 29.1-30.0
+
+============================================================================================================================================
+CALCIUM-SPECIFIC TEST with the fitted a_Na
+============================================================================================================================================
+gain = 10^(lgC10[partner] - lgC10[Ca water]): how many times less PFOA the Ca water needs to reach Pi = 10 mN/m.
+Zhou (single point): ratio of Pi at 0.4 mM.
+pair                                                  measured  V2 + Kh15 + KNa0.82,
+Ca vs Na counter-ion, no salt                             6.62           11.67-12.62
+10 mM CaCl2 vs 50 mM NaCl (I 30 vs 50 mM)                 2.57             5.95-6.20
+150 mM CaCl2 vs 500 mM NaCl (I 450 vs 500 mM)             0.96             2.33-2.37
+10 NaCl + 5 CaCl2 vs 50 mM NaCl (I 25 vs 50)              1.99             4.53-4.61
+100 NaCl + 50 CaCl2 vs 200 mM NaCl (I 250 vs 200)         1.29             3.24-3.41
+0.06 M CaCl2 vs 0.06 M NaCl                               4.13             8.58-9.18
+0.06 M NaCl vs DI (Na control)                            4.23           19.61-22.84
+Zhou Pi ratio 10 mM CaCl2 / 100 mM NaCl                   1.25             1.41-1.46
+Zhou Pi ratio 100 mM CaCl2 / 100 mM NaCl                  1.49             1.68-1.76
+Zhou Pi ratio 100 mM NaCl / none (Na control)             1.18           15.83-17.13
+
+============================================================================================================================================
+same, protonation 'intrinsic' for the acid sets
+============================================================================================================================================
+gain = 10^(lgC10[partner] - lgC10[Ca water]): how many times less PFOA the Ca water needs to reach Pi = 10 mN/m.
+Zhou (single point): ratio of Pi at 0.4 mM.
+pair                                                  measured  V2 + Kh15 + KNa0.82,
+Ca vs Na counter-ion, no salt                             6.62           11.59-12.45
+10 mM CaCl2 vs 50 mM NaCl (I 30 vs 50 mM)                 2.57             5.95-6.19
+150 mM CaCl2 vs 500 mM NaCl (I 450 vs 500 mM)             0.96             2.33-2.37
+10 NaCl + 5 CaCl2 vs 50 mM NaCl (I 25 vs 50)              1.99             4.53-4.61
+100 NaCl + 50 CaCl2 vs 200 mM NaCl (I 250 vs 200)         1.29             3.24-3.41
+0.06 M CaCl2 vs 0.06 M NaCl                               4.13             6.37-7.04
+0.06 M NaCl vs DI (Na control)                            4.23             2.12-2.23
+Zhou Pi ratio 10 mM CaCl2 / 100 mM NaCl                   1.25             1.25-1.28
+Zhou Pi ratio 100 mM CaCl2 / 100 mM NaCl                  1.49             1.47-1.53
+Zhou Pi ratio 100 mM NaCl / none (Na control)             1.18             1.58-1.61

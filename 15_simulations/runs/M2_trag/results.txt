@@ -1,0 +1,8 @@
+job M2_trag; frames used 901 (1.0 to 10.0 ns, first 1.0 ns discarded)
+bulk water 996 kg/m3; Gibbs surfaces at z = 5.51 and 10.44 nm
+
+fraction of frames with head within 1 nm of a surface (adsorbed): 1.00
+head depth below Gibbs surface: mean 0.27 nm +/- 0.02 (5-block error); median 0.26; 10-90% 0.09 to 0.47
+   block means: 0.24 0.32 0.28 0.27 0.23
+tilt: <cos> 0.64 +/- 0.01 (1 = upright tail-to-air, 0 = flat, -1 = tail into water); mean angle from normal 48 deg
+   block means: 0.63 0.66 0.62 0.63 0.64

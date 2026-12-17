@@ -1,0 +1,7 @@
+# Tested with Python 3.11.9
+numpy>=2.0        # tested 2.4.6
+scipy>=1.13       # tested 1.17.1
+matplotlib>=3.8   # tested 3.11.0
+# Optional: only 02_analysis/checks/calcium_datasets/extract_vector_points.py and
+# 07_manuscript/v08/fig_schematics.py use it
+# pymupdf

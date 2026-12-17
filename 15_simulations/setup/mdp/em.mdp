@@ -1,0 +1,11 @@
+; energy minimisation
+integrator      = steep
+nsteps          = 5000
+emtol           = 500
+cutoff-scheme   = Verlet
+coulombtype     = PME
+rcoulomb        = 1.2
+vdwtype         = cut-off
+vdw-modifier    = potential-shift
+rvdw            = 1.2
+pbc             = xyz

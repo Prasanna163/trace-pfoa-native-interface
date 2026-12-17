@@ -1,0 +1,284 @@
+
+### registered base, model C: Na 0/8, Ca 0/10, acid 0/2
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: never MISS
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: +1.40..+1.50 MISS
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: +1.36..+1.47 MISS
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +1.52..+1.62 MISS
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +1.39..+1.49 MISS
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +1.47..+1.57 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: never MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: never MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: never MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: +1.24..+1.35 MISS
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: never MISS
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: +1.39..+1.50 MISS
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: +1.30..+1.42 MISS
+  Alraigi: PFOA acid, DI: +0.33..+0.38 MISS
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.84..+0.90 MISS
+  Alraigi: PFOA acid, 0.06 M CaCl2: +1.33..+1.38 MISS
+  Zhou: PFOA acid 0.4 mM, none: 0.20-0.24x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.31-0.36x MISS
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.25-0.28x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.28-0.31x MISS
+
+### registered base, model B: Na 8/8, Ca 10/10, acid 0/0
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.07..+0.07
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: -0.00..-0.00
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: -0.02..-0.02
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +0.14..+0.14
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +0.01..+0.01
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +0.07..+0.07
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.04..+0.04
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: -0.08..-0.08
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: -0.02..-0.02
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: -0.04..-0.04
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: -0.09..-0.09
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: -0.09..-0.09
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: -0.11..-0.11
+  Alraigi: PFOA acid, DI: n/a
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.14..+0.14
+  Alraigi: PFOA acid, 0.06 M CaCl2: +0.15..+0.15
+  Zhou: PFOA acid 0.4 mM, none: n/a
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.89-0.89x
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.80-0.80x
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.88-0.88x
+
+### registered base, model C+B: Na 1/8, Ca 4/10, acid 0/0
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.25..+0.26 (theta_X at Pi10 0.90-0.90)
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: +0.32..+0.34 (theta_X at Pi10 0.87-0.88) MISS
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: +0.31..+0.33 (theta_X at Pi10 0.86-0.87) MISS
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +0.49..+0.51 (theta_X at Pi10 0.86-0.86) MISS
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +0.37..+0.38 (theta_X at Pi10 0.85-0.86) MISS
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +0.45..+0.46 (theta_X at Pi10 0.85-0.86) MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.31..+0.32 (theta_X at Pi10 0.92-0.92) MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: +0.27..+0.28 (theta_X at Pi10 0.91-0.91)
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: +0.33..+0.35 (theta_X at Pi10 0.89-0.89) MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: +0.33..+0.35 (theta_X at Pi10 0.85-0.86) MISS
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: +0.28..+0.28 (theta_X at Pi10 0.91-0.91)
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: +0.26..+0.28 (theta_X at Pi10 0.89-0.89)
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: +0.27..+0.29 (theta_X at Pi10 0.86-0.86)
+  Alraigi: PFOA acid, DI: n/a
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.47..+0.49 (theta_X at Pi10 0.87-0.88) MISS
+  Alraigi: PFOA acid, 0.06 M CaCl2: +0.55..+0.56 (theta_X at Pi10 0.87-0.87) MISS
+  Zhou: PFOA acid 0.4 mM, none: n/a
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.66-0.68x MISS
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.61-0.62x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.69-0.70x MISS
+
+### registered base, model C|B: Na 8/8, Ca 9/10, acid 0/0
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.06..+0.07
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: +0.00..+0.00
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: -0.02..-0.01
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +0.15..+0.15
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +0.02..+0.03
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +0.09..+0.10
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.04..+0.04
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: -0.07..-0.07
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: -0.01..-0.00
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: -0.01..+0.01
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: -0.08..-0.07
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: -0.08..-0.07
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: -0.07..-0.06
+  Alraigi: PFOA acid, DI: n/a
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.16..+0.17
+  Alraigi: PFOA acid, 0.06 M CaCl2: +0.18..+0.21
+  Zhou: PFOA acid 0.4 mM, none: n/a
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.87-0.88x
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.78-0.79x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.86-0.87x
+
+### registered base, model BRU: Na 1/8, Ca 1/10, acid 0/2
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.02..+0.02
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: +0.33..+0.33 MISS
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: +0.52..+0.52 MISS
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +0.88..+0.88 MISS
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +0.87..+0.87 MISS
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +1.09..+1.09 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.84..+0.84 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: +0.36..+0.36 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: +0.74..+0.74 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: +1.08..+1.08 MISS
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: +0.28..+0.28
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: +0.63..+0.63 MISS
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: +1.00..+1.00 MISS
+  Alraigi: PFOA acid, DI: +0.59..+0.59 MISS
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.52..+0.52 MISS
+  Alraigi: PFOA acid, 0.06 M CaCl2: +1.13..+1.13 MISS
+  Zhou: PFOA acid 0.4 mM, none: 0.20-0.20x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.58-0.58x MISS
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.47-0.47x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.39-0.39x MISS
+
+### registered base, model C+BRU: Na 0/8, Ca 0/10, acid 0/2
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.40..+0.41 (theta_X at Pi10 0.71-0.71) MISS
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: +0.64..+0.67 (theta_X at Pi10 0.68-0.69) MISS
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: +0.78..+0.81 (theta_X at Pi10 0.65-0.67) MISS
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +1.10..+1.13 (theta_X at Pi10 0.62-0.64) MISS
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +1.06..+1.09 (theta_X at Pi10 0.61-0.63) MISS
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +1.23..+1.27 (theta_X at Pi10 0.58-0.60) MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: never MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: +0.70..+0.72 (theta_X at Pi10 0.69-0.70) MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: +0.98..+1.01 (theta_X at Pi10 0.64-0.66) MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: +1.13..+1.19 (theta_X at Pi10 0.53-0.57) MISS
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: +0.65..+0.66 (theta_X at Pi10 0.71-0.71) MISS
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: +0.89..+0.93 (theta_X at Pi10 0.65-0.67) MISS
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: +1.11..+1.17 (theta_X at Pi10 0.57-0.60) MISS
+  Alraigi: PFOA acid, DI: +0.38..+0.43 (theta_X at Pi10 0.38-0.41) MISS
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.73..+0.76 (theta_X at Pi10 0.62-0.64) MISS
+  Alraigi: PFOA acid, 0.06 M CaCl2: +1.26..+1.28 (theta_X at Pi10 0.57-0.58) MISS
+  Zhou: PFOA acid 0.4 mM, none: 0.19-0.23x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.41-0.44x MISS
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.32-0.34x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.33-0.34x MISS
+
+### registered base, model C|BRU: Na 1/8, Ca 1/10, acid 0/2
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.02..+0.02
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: +0.33..+0.33 MISS
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: +0.51..+0.51 MISS
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +0.88..+0.88 MISS
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +0.87..+0.87 MISS
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +1.09..+1.09 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.83..+0.84 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: +0.36..+0.36 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: +0.73..+0.74 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: +1.08..+1.08 MISS
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: +0.28..+0.28
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: +0.62..+0.62 MISS
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: +0.99..+1.00 MISS
+  Alraigi: PFOA acid, DI: +0.59..+0.59 MISS
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.52..+0.53 MISS
+  Alraigi: PFOA acid, 0.06 M CaCl2: +1.14..+1.15 MISS
+  Zhou: PFOA acid 0.4 mM, none: 0.19-0.20x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.58-0.58x MISS
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.46-0.47x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.38-0.39x MISS
+
+### minimal base, model C: Na 0/8, Ca 8/10, acid 1/2
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.71..+0.76 MISS
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: +0.97..+1.07 MISS
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: +0.91..+1.02 MISS
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +1.05..+1.15 MISS
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +0.91..+1.01 MISS
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +0.97..+1.07 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.16..+0.20
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: -0.02..+0.07
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: -0.04..+0.06
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: -0.09..-0.00
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: +0.05..+0.14
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: -0.02..+0.08
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: +0.02..+0.11
+  Alraigi: PFOA acid, DI: +0.05..+0.10
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.50..+0.56 MISS
+  Alraigi: PFOA acid, 0.06 M CaCl2: +0.17..+0.24
+  Zhou: PFOA acid 0.4 mM, none: 0.49-0.56x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.61-0.67x MISS
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.79-0.81x (E4 numerical failure excluded) MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.77-0.80x MISS
+
+### minimal base, model C+B: Na 1/8, Ca 9/10, acid 0/0
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.24..+0.25 (theta_X at Pi10 0.90-0.90)
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: +0.30..+0.32 (theta_X at Pi10 0.87-0.87) MISS
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: +0.28..+0.31 (theta_X at Pi10 0.86-0.86) MISS
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +0.46..+0.48 (theta_X at Pi10 0.85-0.85) MISS
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +0.34..+0.36 (theta_X at Pi10 0.84-0.85) MISS
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +0.42..+0.44 (theta_X at Pi10 0.84-0.85) MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.18..+0.19 (theta_X at Pi10 0.88-0.88)
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: +0.03..+0.08 (theta_X at Pi10 0.85-0.86)
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: +0.03..+0.09 (theta_X at Pi10 0.80-0.82)
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: -0.03..+0.03 (theta_X at Pi10 0.71-0.74)
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: +0.07..+0.11 (theta_X at Pi10 0.86-0.87)
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: +0.02..+0.07 (theta_X at Pi10 0.82-0.84)
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: +0.02..+0.07 (theta_X at Pi10 0.77-0.80)
+  Alraigi: PFOA acid, DI: n/a
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.40..+0.43 (theta_X at Pi10 0.85-0.86) MISS
+  Alraigi: PFOA acid, 0.06 M CaCl2: +0.22..+0.26 (theta_X at Pi10 0.76-0.78)
+  Zhou: PFOA acid 0.4 mM, none: n/a
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.71-0.73x MISS
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.75-0.76x (E4 numerical failure excluded) MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.84-0.85x
+
+### minimal base, model C|B: Na 8/8, Ca 9/10, acid 0/0
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.06..+0.07
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: +0.00..+0.00
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: -0.02..-0.01
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +0.15..+0.15
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +0.02..+0.03
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +0.09..+0.10
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.04..+0.04
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: -0.07..-0.07
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: -0.01..-0.01
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: -0.02..-0.01
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: -0.08..-0.08
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: -0.08..-0.08
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: -0.08..-0.07
+  Alraigi: PFOA acid, DI: n/a
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.16..+0.17
+  Alraigi: PFOA acid, 0.06 M CaCl2: +0.18..+0.20
+  Zhou: PFOA acid 0.4 mM, none: n/a
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.87-0.88x
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.79-0.79x (E4 numerical failure excluded) MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.86-0.87x
+
+### minimal base, model C+BRU: Na 0/8, Ca 8/10, acid 1/2
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.37..+0.39 (theta_X at Pi10 0.70-0.70) MISS
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: +0.58..+0.62 (theta_X at Pi10 0.65-0.66) MISS
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: +0.69..+0.73 (theta_X at Pi10 0.60-0.63) MISS
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +0.95..+1.01 (theta_X at Pi10 0.54-0.57) MISS
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +0.87..+0.93 (theta_X at Pi10 0.50-0.54) MISS
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +0.98..+1.05 (theta_X at Pi10 0.44-0.48) MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.20..+0.25 (theta_X at Pi10 0.19-0.21)
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: +0.04..+0.12 (theta_X at Pi10 0.33-0.37)
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: +0.01..+0.11 (theta_X at Pi10 0.16-0.19)
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: -0.07..+0.02 (theta_X at Pi10 0.07-0.08)
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: +0.10..+0.18 (theta_X at Pi10 0.40-0.45)
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: +0.04..+0.13 (theta_X at Pi10 0.21-0.25)
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: +0.05..+0.15 (theta_X at Pi10 0.10-0.13)
+  Alraigi: PFOA acid, DI: +0.10..+0.15 (theta_X at Pi10 0.24-0.26)
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.52..+0.57 (theta_X at Pi10 0.50-0.53) MISS
+  Alraigi: PFOA acid, 0.06 M CaCl2: +0.20..+0.27 (theta_X at Pi10 0.10-0.12)
+  Zhou: PFOA acid 0.4 mM, none: 0.44-0.50x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.58-0.63x MISS
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.76-0.78x (E4 numerical failure excluded) MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.74-0.77x MISS
+
+### minimal base, model C|BRU: Na 1/8, Ca 1/10, acid 0/2
+  Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.02..+0.02
+  Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: +0.33..+0.33 MISS
+  Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: +0.51..+0.51 MISS
+  Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: +0.88..+0.88 MISS
+  Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: +0.87..+0.87 MISS
+  Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: +1.09..+1.09 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: +0.83..+0.84 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: +0.36..+0.36 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: +0.73..+0.74 MISS
+  Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: +1.08..+1.08 MISS
+  Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: +0.28..+0.28
+  Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: +0.62..+0.62 MISS
+  Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: +0.99..+1.00 MISS
+  Alraigi: PFOA acid, DI: +0.59..+0.59 MISS
+  Alraigi: PFOA acid, 0.06 M NaCl: +0.52..+0.53 MISS
+  Alraigi: PFOA acid, 0.06 M CaCl2: +1.14..+1.14 MISS
+  Zhou: PFOA acid 0.4 mM, none: 0.19-0.20x MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 0.58-0.58x MISS
+  Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 0.46-0.47x (E4 numerical failure excluded) MISS
+  Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 0.39-0.39x MISS
+
+Physical crossover C* (PFAS charge = native charge), all conditions and members: 0.15-4.45 mg/L
+
+### Trace: hybrid (C+B) K_i / C-OH K_i, and coverage weights, member range
+  registered Lyu 1 mg/L 10 mM             ratio 1.0089-1.0103  wB 2.4e-02  wBRU 9.2e-03
+  registered Lyu 0.01 mg/L 10 mM          ratio 0.9999-1.0000  wB 2.5e-04  wBRU 9.2e-05
+  registered Lyu 1 mg/L 100 mM            ratio 1.1680-1.1893  wB 8.5e-02  wBRU 9.2e-03
+  registered Li 6.8 ug/L 30 mM NaCl       ratio 1.0000-1.0001  wB 3.2e-04  wBRU 6.3e-05
+  registered Li 6.8 ug/L 10 mM CaCl2      ratio 1.0007-1.0009  wB 9.9e-04  wBRU 6.3e-05
+  registered Table2 1 ug/L 100 mM         ratio 1.0001-1.0001  wB 9.3e-05  wBRU 9.2e-06
+  registered Rong 1 ug/L 10 mM CaCl2      ratio 1.0002-1.0003  wB 1.8e-04  wBRU 9.2e-06
+  registered Lyu chi2 C-OH 11.3-14.0  hybrid C+B 14.1-18.3 (K0 not refitted)
+  minimal    Lyu 1 mg/L 10 mM             ratio 1.0084-1.0098  wB 2.4e-02  wBRU 9.2e-03
+  minimal    Lyu 0.01 mg/L 10 mM          ratio 0.9999-1.0000  wB 2.5e-04  wBRU 9.2e-05
+  minimal    Lyu 1 mg/L 100 mM            ratio 1.1535-1.1746  wB 8.5e-02  wBRU 9.2e-03
+  minimal    Li 6.8 ug/L 30 mM NaCl       ratio 1.0000-1.0001  wB 3.2e-04  wBRU 6.3e-05
+  minimal    Li 6.8 ug/L 10 mM CaCl2      ratio 1.0007-1.0010  wB 9.9e-04  wBRU 6.3e-05
+  minimal    Table2 1 ug/L 100 mM         ratio 1.0001-1.0001  wB 9.3e-05  wBRU 9.2e-06
+  minimal    Rong 1 ug/L 10 mM CaCl2      ratio 1.0002-1.0003  wB 1.8e-04  wBRU 9.2e-06
+  minimal    Lyu chi2 C-OH 11.9-16.1  hybrid C+B 15.8-21.2 (K0 not refitted)

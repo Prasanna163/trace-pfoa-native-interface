@@ -1,0 +1,16 @@
+counter-ion NA, valence 1 ('Na+' below means this ion; fractions count its charge)
+job C36: 72 PFOA, 751 frames after 5 ns
+head planes 3.73 nm apart; area per PFOA 0.69 nm2; Gouy-Chapman length 0.155 nm
+Na+ fraction (per PFOA charge) found from the vapour side down to a distance below the mean head plane:
+  distance(nm)   MD     point-ion Poisson-Boltzmann
+   0.00        0.29    0.00
+   0.20        0.54    0.57
+   0.35        0.70    0.71
+   0.50        0.81    0.78
+   0.70        0.89    0.85
+   1.00        0.94    0.90
+   1.50        0.98    0.96
+heads with a Na+ within 0.35 nm: 0.353
+Na+ ions within 0.35 nm of any head: 0.338
+heads touched by each such Na+: 1.17
+tilt: mean 35.2 deg, standard deviation 16.9 deg

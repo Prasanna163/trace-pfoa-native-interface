@@ -1,0 +1,10 @@
+[ defaults ]
+1        2         yes       0.5     0.8333
+#include "ff_types.itp"
+#include "pfoah.itp"
+#include "tip4p2005.itp"
+[ system ]
+N36
+[ molecules ]
+pfoah  72
+SOL  3403

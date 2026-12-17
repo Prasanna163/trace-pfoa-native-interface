@@ -1,0 +1,16 @@
+[ defaults ]
+; nbfunc comb-rule gen-pairs fudgeLJ fudgeQQ   (GAFF2)
+1        2         yes       0.5     0.8333
+#include "ff_types.itp"
+#include "pfoa.itp"
+#include "tip4p2005.itp"
+#include "na.itp"
+#include "cl.itp"
+[ system ]
+PFOA + Na in a TIP4P/2005 slab
+[ molecules ]
+pfoa  1
+NA    1
+SOL         4038
+NA               37
+CL               37

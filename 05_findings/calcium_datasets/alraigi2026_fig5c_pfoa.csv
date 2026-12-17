@@ -1,0 +1,36 @@
+source,panel,pfoa_form,water,nacl_M,cacl2_M,pfoa_ppm,pfoa_M,gamma_mN_m,T_C,pH,method,read
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M CaCl2,0.0,0.06,0.1,2.415e-07,72.8,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M CaCl2,0.0,0.06,1,2.416e-06,69.13,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M CaCl2,0.0,0.06,5.001,1.208e-05,65.98,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M CaCl2,0.0,0.06,15,3.623e-05,58.3,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M CaCl2,0.0,0.06,25,6.039e-05,54.93,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M CaCl2,0.0,0.06,50.01,0.0001208,51.0,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M CaCl2,0.0,0.06,100,0.0002415,45.15,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M CaCl2,0.0,0.06,200,0.0004831,39.43,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M CaCl2,0.0,0.06,300,0.0007246,34.23,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M CaCl2,0.0,0.06,400.1,0.0009662,33.1,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M CaCl2,0.0,0.06,600.1,0.001449,29.03,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M NaCl,0.06,0.0,0.1,2.415e-07,72.8,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M NaCl,0.06,0.0,5.001,1.208e-05,68.07,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M NaCl,0.06,0.0,15,3.623e-05,66.17,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M NaCl,0.06,0.0,25,6.039e-05,64.23,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M NaCl,0.06,0.0,50.01,0.0001208,60.47,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M NaCl,0.06,0.0,100,0.0002415,56.7,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M NaCl,0.06,0.0,200,0.0004831,51.23,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M NaCl,0.06,0.0,300,0.0007246,47.37,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M NaCl,0.06,0.0,400.1,0.0009662,45.37,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M NaCl,0.06,0.0,600.1,0.001449,40.27,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",0.06 M NaCl,0.06,0.0,800.1,0.001932,35.37,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,0.1,2.415e-07,72.8,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,1,2.416e-06,72.6,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,5.001,1.208e-05,72.33,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,15,3.623e-05,72.3,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,25,6.039e-05,71.47,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,50.01,0.0001208,69.8,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,100,0.0002415,66.05,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,200,0.0004831,59.03,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,300,0.0007246,57.83,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,400.1,0.0009662,53.68,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,600.1,0.001449,47.8,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,800.1,0.001932,42.65,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre
+Alraigi2026,5c,"PFOA free acid, no pH adjustment",DI,0.0,0.0,1000,0.002415,38.63,21 +-1,not stated (acid form),"Kibron Wilhelmy-type probe, 60 min",vector marker centre

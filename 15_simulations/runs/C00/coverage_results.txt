@@ -1,0 +1,1 @@
+surface tension 68.8 +/- 0.3 mN/m

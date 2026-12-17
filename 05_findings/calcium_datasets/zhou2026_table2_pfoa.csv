@@ -1,0 +1,5 @@
+source,doi,pfoa_form,water,nacl_M,cacl2_M,pfoa_M,gamma_mN_m,T_C,pH,method,read,gamma_sd
+Zhou2026,10.1021/acs.langmuir.5c04005,PFOA free acid (95%) no pH adjustment,none,0,0,0.0004,52.562,25,not stated (acid form),"Wilhelmy plate, 1 h",Table 2 (tabulated),2.603
+Zhou2026,10.1021/acs.langmuir.5c04005,PFOA free acid (95%) no pH adjustment,100 mM NaCl,0.1,0,0.0004,49.115,25,not stated (acid form),"Wilhelmy plate, 1 h",Table 2 (tabulated),0.405
+Zhou2026,10.1021/acs.langmuir.5c04005,PFOA free acid (95%) no pH adjustment,10 mM CaCl2,0,0.01,0.0004,43.488,25,not stated (acid form),"Wilhelmy plate, 1 h",Table 2 (tabulated),0.330
+Zhou2026,10.1021/acs.langmuir.5c04005,PFOA free acid (95%) no pH adjustment,100 mM CaCl2,0,0.1,0.0004,37.848,25,not stated (acid form),"Wilhelmy plate, 1 h",Table 2 (tabulated),0.144

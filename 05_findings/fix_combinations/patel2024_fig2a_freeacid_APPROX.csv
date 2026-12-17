@@ -1,0 +1,6 @@
+source,doi,pfoa_form,pfoa_M,gamma_mN_m,T_C,method,read,uncertainty
+Patel2024,10.1021/acs.langmuir.3c03398,PFOA free acid in DI water (start of NaOH titration; no base added),0.0005,60,20,pendant drop (Biolin),approximate: read by eye from the screen render of Fig. 2a at zero NaOH; not vector-extracted,+-3 mN/m
+Patel2024,10.1021/acs.langmuir.3c03398,PFOA free acid in DI water,0.002,47,20,pendant drop,approximate as above,+-3
+Patel2024,10.1021/acs.langmuir.3c03398,PFOA free acid in DI water,0.004,30,20,pendant drop,approximate as above,+-3
+Patel2024,10.1021/acs.langmuir.3c03398,PFOA free acid in DI water,0.006,25,20,pendant drop,approximate as above,+-3
+Patel2024,10.1021/acs.langmuir.3c03398,PFOA free acid in DI water,0.007,20,20,pendant drop,approximate as above (abstract-level statement: ~20 mN/m at 7 mM),+-3

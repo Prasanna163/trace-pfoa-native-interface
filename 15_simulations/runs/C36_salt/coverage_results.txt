@@ -1,0 +1,8 @@
+job C36_salt: 72 PFOA, frames 751 (5.0 to 20.0 ns)
+Gibbs surfaces z = 6.01 and 9.97 nm
+adsorbed per surface 36.0 (area 0.69 nm2 each, Gamma 2.39 umol/m2); fraction adsorbed 1.000
+head depth (nm): 0.14 +/- 0.00; blocks 0.15 0.15 0.14 0.14 0.14
+tilt <cos>: 0.78 +/- 0.00; blocks 0.78 0.79 0.78 0.78 0.78
+Na-paired fraction: 0.368 +/- 0.003; blocks 0.365 0.358 0.376 0.372 0.372
+mean tilt angle from the normal (average of per-molecule angles, as in 18_analyse_job.py): 35 deg
+surface tension 51.9 +/- 0.6 mN/m

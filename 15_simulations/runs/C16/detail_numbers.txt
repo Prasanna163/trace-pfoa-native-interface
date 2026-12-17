@@ -1,0 +1,16 @@
+Temperature                 298.174      0.023    2.64936  -0.101194  (K)
+Potential                   -182065        6.9    432.294   -7.21114  (kJ/mol)
+job carboxylate O - Na+: first peak 0.232 nm, first minimum 0.316 nm, neighbours within 0.35 nm per O 0.090
+job carboxylate O - water O: first peak 0.268 nm, first minimum 0.318 nm, neighbours within 0.35 nm per O 3.027
+one PFOA carboxylate O - Na+: first peak 0.244 nm, first minimum 0.246 nm, neighbours within 0.35 nm per O 0.006
+one PFOA carboxylate O - water O: first peak 0.270 nm, first minimum 0.306 nm, neighbours within 0.35 nm per O 3.023
+cutoff 0.30 nm: heads with a Na+ 0.133; Na+ with a head 0.128
+cutoff 0.35 nm: heads with a Na+ 0.140; Na+ with a head 0.135
+cutoff 0.55 nm: heads with a Na+ 0.514; Na+ with a head 0.465
+Na-head contacts at 10 ps spacing: 1380 episodes, mean 50 ps, median 30 ps, 90th percentile 130 ps, longest 0.49 ns; seen in one frame only 0.34
+distinct Na+ partners per head over the window: mean 13.0; heads never touched: 0.000
+per-head fraction of time touching Na+: min 0.07, median 0.13, max 0.25
+molecules that changed surface: 0
+upper surface: RMS lateral displacement (nm) 1 ns 1.62, 5 ns 3.75, 10 ns 4.78; of 6 nearest neighbours, 0.36 are still neighbours after 15 ns (random would be 0.40); spread of head height (SD) 0.263 nm
+lower surface: RMS lateral displacement (nm) 1 ns 1.68, 5 ns 3.96, 10 ns 5.99; of 6 nearest neighbours, 0.40 are still neighbours after 15 ns (random would be 0.40); spread of head height (SD) 0.170 nm
+backbone C-C-C-C: fraction beyond 150 deg 0.778, beyond 170 deg 0.212

@@ -1,0 +1,10 @@
+job M2_salt; frames used 901 (1.0 to 10.0 ns, first 1.0 ns discarded)
+bulk water 984 kg/m3; Gibbs surfaces at z = 5.53 and 10.44 nm
+
+fraction of frames with head within 1 nm of a surface (adsorbed): 1.00
+head depth below Gibbs surface: mean 0.29 nm +/- 0.01 (5-block error); median 0.29; 10-90% 0.11 to 0.47
+   block means: 0.26 0.29 0.31 0.29 0.31
+tilt: <cos> 0.66 +/- 0.01 (1 = upright tail-to-air, 0 = flat, -1 = tail into water); mean angle from normal 47 deg
+   block means: 0.63 0.68 0.67 0.66 0.65
+NA: bulk 0.36 /nm3; relative density at depth 0.0-0.3 nm: 0.15, 0.3-0.6 nm: 0.68, 0.6-1.0 nm: 1.04
+CL: bulk 0.36 /nm3; relative density at depth 0.0-0.3 nm: 0.10, 0.3-0.6 nm: 0.61, 0.6-1.0 nm: 0.99

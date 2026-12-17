@@ -1,0 +1,260 @@
+
+### registered / base
+- [Ca] Alraigi: PFOA acid, 0.06 M CaCl2: 9 pts with Pi>5; fold median 7.70x (range 3.35-20.99); slope dlog fold/dlog C -0.42; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Alraigi: PFOA acid, 0.06 M NaCl: 9 pts with Pi>5; fold median 2.96x (range 1.87-10.22); slope dlog fold/dlog C -0.45; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Alraigi: PFOA acid, DI: 7 pts with Pi>5; fold median 1.45x (range 1.34-2.28); slope dlog fold/dlog C -0.25; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 9.03x (range 7.71-10.72); slope dlog fold/dlog C +0.04; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 29.23x (range 25.34-31.65); slope dlog fold/dlog C +0.08; within +-0.3 mN/m: 0; model never reaches: 3
+- [Na] Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 36.10x (range 35.31-38.84); slope dlog fold/dlog C +0.00; within +-0.3 mN/m: 0; model never reaches: 3
+- [Na] Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 33.75x (range 33.33-34.17); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 3
+- [Na] Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 28.46x (range 24.34-33.01); slope dlog fold/dlog C +0.09; within +-0.3 mN/m: 0; model never reaches: 3
+- [Na] Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 26.62x (range 16.34-43.36); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 3
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: 3 pts with Pi>5; fold median 13.48x (range 12.79-14.21); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: 4 pts with Pi>5; fold median 17.94x (range 16.95-21.80); slope dlog fold/dlog C -0.00; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: 3 pts with Pi>5; fold median 28.02x (range 26.69-29.40); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: 4 pts with Pi>5; fold median 21.19x (range 11.72-22.80); slope dlog fold/dlog C +0.30; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: 3 pts with Pi>5; fold median 29.63x (range 29.63-29.63); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 2
+- [Ca] Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: 4 pts with Pi>5; fold median 27.46x (range 25.45-29.62); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 2
+- [Ca] Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: 3 pts with Pi>5; fold median 24.30x (range 23.52-25.11); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 1 pts with Pi>5; fold median 5.44x (range 5.44-5.44); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 1 pts with Pi>5; fold median 6.87x (range 6.87-6.87); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 1 pts with Pi>5; fold median 3.76x (range 3.76-3.76); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Zhou: PFOA acid 0.4 mM, none: 1 pts with Pi>5; fold median 3.58x (range 3.58-3.58); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+  Na points regression: log fold = -1.00 -0.19 logC +0.26 pH +0.13 [Le lab]  (n 28; lab, method, purity, T and pH are confounded: 3 labs)
+  Na by lab Alraigi2026: median fold 2.96x, bulk pH 2.7-4.4
+  Na by lab Le2022: median fold 28.84x, bulk pH 6.0-6.0
+  Na by lab Zhou2026: median fold 3.76x, bulk pH 3.4-3.4
+
+### registered / 4 Na Stern 0.82/M
+- [Ca] Alraigi: PFOA acid, 0.06 M CaCl2: 9 pts with Pi>5; fold median 8.14x (range 3.54-22.24); slope dlog fold/dlog C -0.42; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Alraigi: PFOA acid, 0.06 M NaCl: 9 pts with Pi>5; fold median 2.81x (range 1.85-8.41); slope dlog fold/dlog C -0.41; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Alraigi: PFOA acid, DI: 7 pts with Pi>5; fold median 1.49x (range 1.37-2.34); slope dlog fold/dlog C -0.25; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 3.97x (range 3.25-4.99); slope dlog fold/dlog C -0.27; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 5.13x (range 4.24-7.39); slope dlog fold/dlog C -0.15; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 5.16x (range 4.73-7.95); slope dlog fold/dlog C -0.14; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 4.84x (range 4.21-6.75); slope dlog fold/dlog C -0.13; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 5.52x (range 4.38-8.70); slope dlog fold/dlog C -0.20; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 6.34x (range 5.57-7.26); slope dlog fold/dlog C -0.03; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: 3 pts with Pi>5; fold median 13.90x (range 13.19-14.65); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: 4 pts with Pi>5; fold median 17.96x (range 17.65-22.60); slope dlog fold/dlog C -0.02; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: 3 pts with Pi>5; fold median 29.28x (range 27.92-30.71); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: 4 pts with Pi>5; fold median 22.19x (range 12.27-23.87); slope dlog fold/dlog C +0.30; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: 3 pts with Pi>5; fold median 21.59x (range 18.37-25.36); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: 4 pts with Pi>5; fold median 21.46x (range 18.13-22.96); slope dlog fold/dlog C -0.09; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: 3 pts with Pi>5; fold median 13.91x (range 13.79-14.03); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 1 pts with Pi>5; fold median 5.58x (range 5.58-5.58); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 1 pts with Pi>5; fold median 7.05x (range 7.05-7.05); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 1 pts with Pi>5; fold median 3.44x (range 3.44-3.44); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Zhou: PFOA acid 0.4 mM, none: 1 pts with Pi>5; fold median 3.66x (range 3.66-3.66); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+  Na points regression: log fold = -0.87 -0.13 logC +0.28 pH -0.45 [Le lab]  (n 43; lab, method, purity, T and pH are confounded: 3 labs)
+  Na by lab Alraigi2026: median fold 2.81x, bulk pH 2.7-4.4
+  Na by lab Le2022: median fold 5.07x, bulk pH 6.0-6.0
+  Na by lab Zhou2026: median fold 3.44x, bulk pH 3.4-3.4
+
+### registered / 4 Na MD contact (Q)
+- [Ca] Alraigi: PFOA acid, 0.06 M CaCl2: 9 pts with Pi>5; fold median 7.72x (range 3.47-19.83); slope dlog fold/dlog C -0.40; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Alraigi: PFOA acid, 0.06 M NaCl: 9 pts with Pi>5; fold median 2.94x (range 1.90-9.88); slope dlog fold/dlog C -0.44; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Alraigi: PFOA acid, DI: 7 pts with Pi>5; fold median 1.46x (range 1.36-2.29); slope dlog fold/dlog C -0.25; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 7.43x (range 6.82-9.17); slope dlog fold/dlog C -0.03; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 20.38x (range 18.42-22.64); slope dlog fold/dlog C -0.03; within +-0.3 mN/m: 0; model never reaches: 2
+- [Na] Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 24.80x (range 19.67-27.27); slope dlog fold/dlog C -0.10; within +-0.3 mN/m: 0; model never reaches: 2
+- [Na] Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 22.80x (range 22.41-24.85); slope dlog fold/dlog C -0.05; within +-0.3 mN/m: 0; model never reaches: 2
+- [Na] Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 20.64x (range 16.65-24.85); slope dlog fold/dlog C -0.05; within +-0.3 mN/m: 0; model never reaches: 2
+- [Na] Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 31.06x (range 14.83-31.19); slope dlog fold/dlog C +0.20; within +-0.3 mN/m: 0; model never reaches: 2
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: 3 pts with Pi>5; fold median 13.21x (range 12.53-13.94); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: 4 pts with Pi>5; fold median 16.85x (range 15.86-20.17); slope dlog fold/dlog C +0.00; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: 3 pts with Pi>5; fold median 24.06x (range 23.25-24.90); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: 4 pts with Pi>5; fold median 17.68x (range 10.88-18.39); slope dlog fold/dlog C +0.24; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: 3 pts with Pi>5; fold median 24.05x (range 24.05-24.05); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 2
+- [Ca] Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: 4 pts with Pi>5; fold median 21.99x (range 19.34-24.12); slope dlog fold/dlog C -0.07; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: 3 pts with Pi>5; fold median 19.81x (range 19.57-20.07); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 1 pts with Pi>5; fold median 5.54x (range 5.54-5.54); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 1 pts with Pi>5; fold median 6.87x (range 6.87-6.87); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 1 pts with Pi>5; fold median 3.74x (range 3.74-3.74); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Zhou: PFOA acid 0.4 mM, none: 1 pts with Pi>5; fold median 3.60x (range 3.60-3.60); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+  Na points regression: log fold = -0.96 -0.16 logC +0.28 pH +0.02 [Le lab]  (n 33; lab, method, purity, T and pH are confounded: 3 labs)
+  Na by lab Alraigi2026: median fold 2.94x, bulk pH 2.7-4.4
+  Na by lab Le2022: median fold 20.42x, bulk pH 6.0-6.0
+  Na by lab Zhou2026: median fold 3.74x, bulk pH 3.4-3.4
+
+### registered / 3+4 KNa +2 pKa 3.8
+- [Ca] Alraigi: PFOA acid, 0.06 M CaCl2: 9 pts with Pi>5; fold median 1.54x (range 0.62-6.60); slope dlog fold/dlog C -0.51; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Alraigi: PFOA acid, 0.06 M NaCl: 9 pts with Pi>5; fold median 0.54x (range 0.33-2.24); slope dlog fold/dlog C -0.50; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Alraigi: PFOA acid, DI: 7 pts with Pi>5; fold median 0.25x (range 0.23-0.40); slope dlog fold/dlog C -0.27; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 3.20x (range 2.76-3.91); slope dlog fold/dlog C -0.15; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 4.86x (range 4.04-7.00); slope dlog fold/dlog C -0.14; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 5.00x (range 4.60-7.70); slope dlog fold/dlog C -0.14; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 4.73x (range 4.12-6.60); slope dlog fold/dlog C -0.13; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 5.05x (range 4.07-7.94); slope dlog fold/dlog C -0.20; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 6.25x (range 5.50-7.16); slope dlog fold/dlog C -0.03; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: 3 pts with Pi>5; fold median 11.30x (range 10.66-11.96); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: 4 pts with Pi>5; fold median 15.10x (range 14.78-18.32); slope dlog fold/dlog C -0.01; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: 3 pts with Pi>5; fold median 25.32x (range 24.49-26.18); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: 4 pts with Pi>5; fold median 21.15x (range 12.06-22.51); slope dlog fold/dlog C +0.28; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: 3 pts with Pi>5; fold median 17.20x (range 15.37-19.24); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: 4 pts with Pi>5; fold median 19.10x (range 16.62-20.07); slope dlog fold/dlog C -0.07; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: 3 pts with Pi>5; fold median 13.53x (range 13.40-13.67); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 1 pts with Pi>5; fold median 0.99x (range 0.99-0.99); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 1; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 1 pts with Pi>5; fold median 1.32x (range 1.32-1.32); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 1 pts with Pi>5; fold median 0.70x (range 0.70-0.70); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Zhou: PFOA acid 0.4 mM, none: 1 pts with Pi>5; fold median 0.61x (range 0.61-0.61); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+  Na points regression: log fold = -1.90 -0.14 logC +0.36 pH +0.00 [Le lab]  (n 43; lab, method, purity, T and pH are confounded: 3 labs)
+  Na by lab Alraigi2026: median fold 0.54x, bulk pH 2.7-4.4
+  Na by lab Le2022: median fold 4.85x, bulk pH 6.0-6.0
+  Na by lab Zhou2026: median fold 0.70x, bulk pH 3.4-3.4
+
+### registered / 3+4 Q +2 pKa 3.8
+- [Ca] Alraigi: PFOA acid, 0.06 M CaCl2: 9 pts with Pi>5; fold median 1.51x (range 0.61-6.34); slope dlog fold/dlog C -0.51; within +-0.3 mN/m: 1; model never reaches: 0
+- [Na] Alraigi: PFOA acid, 0.06 M NaCl: 9 pts with Pi>5; fold median 0.54x (range 0.33-2.24); slope dlog fold/dlog C -0.50; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Alraigi: PFOA acid, DI: 7 pts with Pi>5; fold median 0.24x (range 0.22-0.39); slope dlog fold/dlog C -0.27; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 4.01x (range 3.66-4.76); slope dlog fold/dlog C -0.00; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 13.71x (range 11.97-15.87); slope dlog fold/dlog C -0.08; within +-0.3 mN/m: 0; model never reaches: 1
+- [Na] Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 18.57x (range 16.20-22.19); slope dlog fold/dlog C -0.11; within +-0.3 mN/m: 0; model never reaches: 2
+- [Na] Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 17.94x (range 14.98-21.05); slope dlog fold/dlog C -0.10; within +-0.3 mN/m: 0; model never reaches: 1
+- [Na] Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 11.54x (range 9.01-15.25); slope dlog fold/dlog C -0.15; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 26.31x (range 14.22-27.14); slope dlog fold/dlog C +0.17; within +-0.3 mN/m: 0; model never reaches: 2
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: 3 pts with Pi>5; fold median 10.78x (range 10.19-11.40); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: 4 pts with Pi>5; fold median 13.85x (range 13.38-16.50); slope dlog fold/dlog C -0.01; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: 3 pts with Pi>5; fold median 21.26x (range 20.76-21.77); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: 4 pts with Pi>5; fold median 17.08x (range 10.72-17.66); slope dlog fold/dlog C +0.23; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: 3 pts with Pi>5; fold median 16.24x (range 15.01-17.56); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: 4 pts with Pi>5; fold median 19.15x (range 17.26-20.33); slope dlog fold/dlog C -0.05; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: 3 pts with Pi>5; fold median 18.64x (range 18.51-18.78); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 1 pts with Pi>5; fold median 0.98x (range 0.98-0.98); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 1; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 1 pts with Pi>5; fold median 1.31x (range 1.31-1.31); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 1 pts with Pi>5; fold median 0.69x (range 0.69-0.69); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Zhou: PFOA acid 0.4 mM, none: 1 pts with Pi>5; fold median 0.60x (range 0.60-0.60); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+  Na points regression: log fold = -1.91 -0.22 logC +0.28 pH +0.61 [Le lab]  (n 37; lab, method, purity, T and pH are confounded: 3 labs)
+  Na by lab Alraigi2026: median fold 0.54x, bulk pH 2.7-4.4
+  Na by lab Le2022: median fold 14.80x, bulk pH 6.0-6.0
+  Na by lab Zhou2026: median fold 0.69x, bulk pH 3.4-3.4
+
+### minimal / base
+- [Ca] Alraigi: PFOA acid, 0.06 M CaCl2: 9 pts with Pi>5; fold median 2.20x (range 1.43-3.45); slope dlog fold/dlog C +0.18; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Alraigi: PFOA acid, 0.06 M NaCl: 9 pts with Pi>5; fold median 1.84x (range 1.49-4.97); slope dlog fold/dlog C -0.28; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Alraigi: PFOA acid, DI: 7 pts with Pi>5; fold median 1.08x (range 0.82-1.22); slope dlog fold/dlog C -0.02; within +-0.3 mN/m: 1; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 4.55x (range 4.19-5.45); slope dlog fold/dlog C -0.13; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 10.13x (range 8.58-13.12); slope dlog fold/dlog C +0.12; within +-0.3 mN/m: 0; model never reaches: 1
+- [Na] Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 13.38x (range 10.24-17.79); slope dlog fold/dlog C +0.18; within +-0.3 mN/m: 0; model never reaches: 2
+- [Na] Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 11.45x (range 9.19-15.06); slope dlog fold/dlog C +0.20; within +-0.3 mN/m: 0; model never reaches: 2
+- [Na] Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 9.91x (range 9.48-10.51); slope dlog fold/dlog C -0.01; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 12.05x (range 7.72-20.98); slope dlog fold/dlog C +0.25; within +-0.3 mN/m: 0; model never reaches: 2
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: 3 pts with Pi>5; fold median 1.26x (range 1.08-1.85); slope dlog fold/dlog C -0.20; within +-0.3 mN/m: 1; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: 4 pts with Pi>5; fold median 1.07x (range 1.03-1.27); slope dlog fold/dlog C +0.04; within +-0.3 mN/m: 3; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: 3 pts with Pi>5; fold median 1.00x (range 1.00-1.39); slope dlog fold/dlog C +0.15; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: 4 pts with Pi>5; fold median 0.96x (range 0.86-1.71); slope dlog fold/dlog C +0.18; within +-0.3 mN/m: 3; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: 3 pts with Pi>5; fold median 1.22x (range 1.18-1.37); slope dlog fold/dlog C +0.04; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: 4 pts with Pi>5; fold median 1.16x (range 1.02-1.59); slope dlog fold/dlog C +0.13; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: 3 pts with Pi>5; fold median 1.16x (range 1.07-1.84); slope dlog fold/dlog C +0.25; within +-0.3 mN/m: 1; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 1 pts with Pi>5; fold median 2.27x (range 2.27-2.27); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 1 pts with Pi>5; fold median 3.06x (range 3.06-3.06); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 1 pts with Pi>5; fold median 2.24x (range 2.24-2.24); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Zhou: PFOA acid 0.4 mM, none: 1 pts with Pi>5; fold median 2.15x (range 2.15-2.15); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+  Na points regression: log fold = -0.61 -0.05 logC +0.23 pH +0.07 [Le lab]  (n 36; lab, method, purity, T and pH are confounded: 3 labs)
+  Na by lab Alraigi2026: median fold 1.84x, bulk pH 2.7-4.4
+  Na by lab Le2022: median fold 9.99x, bulk pH 6.0-6.0
+  Na by lab Zhou2026: median fold 2.24x, bulk pH 3.4-3.4
+
+### minimal / 4 Na Stern 0.82/M
+- [Ca] Alraigi: PFOA acid, 0.06 M CaCl2: 9 pts with Pi>5; fold median 2.34x (range 1.54-3.63); slope dlog fold/dlog C +0.18; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Alraigi: PFOA acid, 0.06 M NaCl: 9 pts with Pi>5; fold median 1.73x (range 1.42-3.39); slope dlog fold/dlog C -0.18; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Alraigi: PFOA acid, DI: 7 pts with Pi>5; fold median 1.11x (range 0.84-1.25); slope dlog fold/dlog C -0.02; within +-0.3 mN/m: 1; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 2.08x (range 1.85-2.75); slope dlog fold/dlog C -0.26; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 2.68x (range 2.04-3.57); slope dlog fold/dlog C +0.17; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 3.58x (range 2.27-5.72); slope dlog fold/dlog C +0.26; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 3.25x (range 2.00-4.89); slope dlog fold/dlog C +0.27; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 2.49x (range 2.38-3.02); slope dlog fold/dlog C +0.03; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 4.34x (range 2.18-7.87); slope dlog fold/dlog C +0.24; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: 3 pts with Pi>5; fold median 1.31x (range 1.12-1.92); slope dlog fold/dlog C -0.20; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: 4 pts with Pi>5; fold median 1.13x (range 1.08-1.33); slope dlog fold/dlog C +0.03; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: 3 pts with Pi>5; fold median 1.06x (range 1.05-1.46); slope dlog fold/dlog C +0.15; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: 4 pts with Pi>5; fold median 1.02x (range 0.90-1.81); slope dlog fold/dlog C +0.18; within +-0.3 mN/m: 3; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: 3 pts with Pi>5; fold median 1.28x (range 1.23-1.43); slope dlog fold/dlog C +0.04; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: 4 pts with Pi>5; fold median 1.20x (range 1.05-1.64); slope dlog fold/dlog C +0.13; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: 3 pts with Pi>5; fold median 1.15x (range 1.06-1.82); slope dlog fold/dlog C +0.24; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 1 pts with Pi>5; fold median 2.49x (range 2.49-2.49); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 1 pts with Pi>5; fold median 3.24x (range 3.24-3.24); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 1 pts with Pi>5; fold median 1.94x (range 1.94-1.94); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Zhou: PFOA acid 0.4 mM, none: 1 pts with Pi>5; fold median 2.21x (range 2.21-2.21); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+  Na points regression: log fold = -0.34 +0.09 logC +0.27 pH -0.54 [Le lab]  (n 43; lab, method, purity, T and pH are confounded: 3 labs)
+  Na by lab Alraigi2026: median fold 1.73x, bulk pH 2.7-4.4
+  Na by lab Le2022: median fold 2.72x, bulk pH 6.0-6.0
+  Na by lab Zhou2026: median fold 1.94x, bulk pH 3.4-3.4
+
+### minimal / 4 Na MD contact (Q)
+- [Ca] Alraigi: PFOA acid, 0.06 M CaCl2: 9 pts with Pi>5; fold median 2.17x (range 1.41-3.42); slope dlog fold/dlog C +0.18; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Alraigi: PFOA acid, 0.06 M NaCl: 9 pts with Pi>5; fold median 1.92x (range 1.53-4.69); slope dlog fold/dlog C -0.25; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Alraigi: PFOA acid, DI: 7 pts with Pi>5; fold median 1.11x (range 0.83-1.24); slope dlog fold/dlog C -0.01; within +-0.3 mN/m: 1; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 3.81x (range 3.47-4.61); slope dlog fold/dlog C -0.17; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 8.39x (range 6.43-9.94); slope dlog fold/dlog C +0.13; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 9.73x (range 7.52-13.16); slope dlog fold/dlog C +0.18; within +-0.3 mN/m: 0; model never reaches: 2
+- [Na] Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 9.61x (range 6.79-13.64); slope dlog fold/dlog C +0.23; within +-0.3 mN/m: 0; model never reaches: 1
+- [Na] Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 7.61x (range 7.12-8.06); slope dlog fold/dlog C +0.00; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 11.83x (range 6.56-19.50); slope dlog fold/dlog C +0.24; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: 3 pts with Pi>5; fold median 1.46x (range 1.18-1.89); slope dlog fold/dlog C -0.14; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: 4 pts with Pi>5; fold median 1.07x (range 1.01-1.30); slope dlog fold/dlog C +0.05; within +-0.3 mN/m: 3; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: 3 pts with Pi>5; fold median 0.99x (range 0.98-1.37); slope dlog fold/dlog C +0.16; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: 4 pts with Pi>5; fold median 0.96x (range 0.85-1.70); slope dlog fold/dlog C +0.18; within +-0.3 mN/m: 3; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: 3 pts with Pi>5; fold median 1.17x (range 1.08-1.18); slope dlog fold/dlog C -0.01; within +-0.3 mN/m: 1; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: 4 pts with Pi>5; fold median 1.13x (range 1.00-1.51); slope dlog fold/dlog C +0.12; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: 3 pts with Pi>5; fold median 1.14x (range 1.05-1.81); slope dlog fold/dlog C +0.24; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 1 pts with Pi>5; fold median 2.30x (range 2.30-2.30); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 1 pts with Pi>5; fold median 3.03x (range 3.03-3.03); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 1 pts with Pi>5; fold median 2.26x (range 2.26-2.26); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Zhou: PFOA acid 0.4 mM, none: 1 pts with Pi>5; fold median 2.18x (range 2.18-2.18); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+  Na points regression: log fold = -0.52 -0.02 logC +0.23 pH -0.03 [Le lab]  (n 39; lab, method, purity, T and pH are confounded: 3 labs)
+  Na by lab Alraigi2026: median fold 1.92x, bulk pH 2.7-4.4
+  Na by lab Le2022: median fold 7.62x, bulk pH 6.0-6.0
+  Na by lab Zhou2026: median fold 2.26x, bulk pH 3.4-3.4
+
+### minimal / 3+4 KNa +2 pKa 3.8
+- [Ca] Alraigi: PFOA acid, 0.06 M CaCl2: 9 pts with Pi>5; fold median 0.97x (range 0.74-1.39); slope dlog fold/dlog C -0.14; within +-0.3 mN/m: 3; model never reaches: 0
+- [Na] Alraigi: PFOA acid, 0.06 M NaCl: 9 pts with Pi>5; fold median 0.34x (range 0.28-1.09); slope dlog fold/dlog C -0.32; within +-0.3 mN/m: 1; model never reaches: 0
+- [acid] Alraigi: PFOA acid, DI: 7 pts with Pi>5; fold median 0.19x (range 0.14-0.21); slope dlog fold/dlog C -0.03; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 1.47x (range 1.45-1.69); slope dlog fold/dlog C -0.01; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 2.54x (range 1.93-3.42); slope dlog fold/dlog C +0.17; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 3.48x (range 2.20-5.58); slope dlog fold/dlog C +0.26; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 3.18x (range 1.96-4.80); slope dlog fold/dlog C +0.27; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 2.26x (range 2.17-2.80); slope dlog fold/dlog C +0.04; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 4.28x (range 2.15-7.77); slope dlog fold/dlog C +0.24; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: 3 pts with Pi>5; fold median 1.31x (range 1.10-1.83); slope dlog fold/dlog C -0.18; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: 4 pts with Pi>5; fold median 1.11x (range 1.06-1.32); slope dlog fold/dlog C +0.04; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: 3 pts with Pi>5; fold median 1.05x (range 1.05-1.46); slope dlog fold/dlog C +0.15; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: 4 pts with Pi>5; fold median 1.02x (range 0.90-1.81); slope dlog fold/dlog C +0.18; within +-0.3 mN/m: 3; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: 3 pts with Pi>5; fold median 1.24x (range 1.20-1.39); slope dlog fold/dlog C +0.04; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: 4 pts with Pi>5; fold median 1.20x (range 1.05-1.63); slope dlog fold/dlog C +0.13; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: 3 pts with Pi>5; fold median 1.15x (range 1.06-1.82); slope dlog fold/dlog C +0.24; within +-0.3 mN/m: 1; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 1 pts with Pi>5; fold median 0.71x (range 0.71-0.71); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 1 pts with Pi>5; fold median 1.09x (range 1.09-1.09); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 1 pts with Pi>5; fold median 0.45x (range 0.45-0.45); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Zhou: PFOA acid 0.4 mM, none: 1 pts with Pi>5; fold median 0.38x (range 0.38-0.38); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+  Na points regression: log fold = -1.47 +0.07 logC +0.39 pH -0.24 [Le lab]  (n 43; lab, method, purity, T and pH are confounded: 3 labs)
+  Na by lab Alraigi2026: median fold 0.34x, bulk pH 2.7-4.4
+  Na by lab Le2022: median fold 2.47x, bulk pH 6.0-6.0
+  Na by lab Zhou2026: median fold 0.45x, bulk pH 3.4-3.4
+
+### minimal / 3+4 Q +2 pKa 3.8
+- [Ca] Alraigi: PFOA acid, 0.06 M CaCl2: 9 pts with Pi>5; fold median 0.94x (range 0.72-1.32); slope dlog fold/dlog C -0.13; within +-0.3 mN/m: 2; model never reaches: 0
+- [Na] Alraigi: PFOA acid, 0.06 M NaCl: 9 pts with Pi>5; fold median 0.34x (range 0.28-1.11); slope dlog fold/dlog C -0.33; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Alraigi: PFOA acid, DI: 7 pts with Pi>5; fold median 0.18x (range 0.14-0.21); slope dlog fold/dlog C -0.02; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 0 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 1.67x (range 1.45-1.80); slope dlog fold/dlog C +0.07; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 100 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 6.14x (range 4.63-7.90); slope dlog fold/dlog C +0.16; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 200 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 8.35x (range 6.06-12.60); slope dlog fold/dlog C +0.21; within +-0.3 mN/m: 0; model never reaches: 1
+- [Na] Le A: Na-PFOA, NaCl 300 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 8.16x (range 5.77-12.20); slope dlog fold/dlog C +0.24; within +-0.3 mN/m: 0; model never reaches: 1
+- [Na] Le A: Na-PFOA, NaCl 50 mM, CaCl2 0 mM: 6 pts with Pi>5; fold median 4.69x (range 4.54-5.65); slope dlog fold/dlog C +0.03; within +-0.3 mN/m: 0; model never reaches: 0
+- [Na] Le A: Na-PFOA, NaCl 500 mM, CaCl2 0 mM: 5 pts with Pi>5; fold median 10.56x (range 6.10-18.15); slope dlog fold/dlog C +0.24; within +-0.3 mN/m: 0; model never reaches: 1
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 0 mM: 3 pts with Pi>5; fold median 1.45x (range 1.16-1.81); slope dlog fold/dlog C -0.13; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 1 mM: 4 pts with Pi>5; fold median 1.05x (range 1.00-1.30); slope dlog fold/dlog C +0.05; within +-0.3 mN/m: 3; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 10 mM: 3 pts with Pi>5; fold median 0.99x (range 0.98-1.37); slope dlog fold/dlog C +0.16; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le C: Ca-PFOA, NaCl 0 mM, CaCl2 150 mM: 4 pts with Pi>5; fold median 0.96x (range 0.85-1.70); slope dlog fold/dlog C +0.18; within +-0.3 mN/m: 3; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 1 mM, CaCl2 0.5 mM: 3 pts with Pi>5; fold median 1.15x (range 1.05-1.15); slope dlog fold/dlog C -0.01; within +-0.3 mN/m: 1; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 10 mM, CaCl2 5 mM: 4 pts with Pi>5; fold median 1.13x (range 0.99-1.51); slope dlog fold/dlog C +0.12; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Le E: Na-PFOA, NaCl 100 mM, CaCl2 50 mM: 3 pts with Pi>5; fold median 1.14x (range 1.05-1.81); slope dlog fold/dlog C +0.24; within +-0.3 mN/m: 2; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 10 mM CaCl2: 1 pts with Pi>5; fold median 0.69x (range 0.69-0.69); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [Ca] Zhou: PFOA acid 0.4 mM, 100 mM CaCl2: 1 pts with Pi>5; fold median 1.06x (range 1.06-1.06); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 1; model never reaches: 0
+- [Na] Zhou: PFOA acid 0.4 mM, 100 mM NaCl: 1 pts with Pi>5; fold median 0.45x (range 0.45-0.45); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+- [acid] Zhou: PFOA acid 0.4 mM, none: 1 pts with Pi>5; fold median 0.37x (range 0.37-0.37); slope dlog fold/dlog C +nan; within +-0.3 mN/m: 0; model never reaches: 0
+  Na points regression: log fold = -1.48 -0.07 logC +0.26 pH +0.48 [Le lab]  (n 40; lab, method, purity, T and pH are confounded: 3 labs)
+  Na by lab Alraigi2026: median fold 0.34x, bulk pH 2.7-4.4
+  Na by lab Le2022: median fold 5.91x, bulk pH 6.0-6.0
+  Na by lab Zhou2026: median fold 0.45x, bulk pH 3.4-3.4

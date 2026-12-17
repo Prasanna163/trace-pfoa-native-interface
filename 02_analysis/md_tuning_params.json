@@ -1,0 +1,76 @@
+{
+ "pi_el": {
+  "C04": 0.373,
+  "C16": 3.023,
+  "C36": 8.726
+ },
+ "F-el": {
+  "Gm_umol": 4.0,
+  "a": -0.25918715306374773,
+  "fit": {
+   "C04": 0.7,
+   "C16": 3.2,
+   "C36": 9.94
+  },
+  "target": {
+   "C04": 0.33,
+   "C16": 0.98,
+   "C36": 10.37
+  },
+  "free_Gm_fit_info": {
+   "Gm_umol": 2.4657668257368828,
+   "a": 1.8999999999999997,
+   "fit": [
+    0.56,
+    1.29,
+    10.38
+   ]
+  }
+ },
+ "F-tot": {
+  "Gm_umol": 4.0,
+  "a": -2.7955752891825507,
+  "fit": {
+   "C04": 0.81,
+   "C16": 4.93,
+   "C36": 18.92
+  },
+  "target": {
+   "C04": 0.7,
+   "C16": 4.0,
+   "C36": 19.1
+  },
+  "free_Gm_fit_info": {
+   "Gm_umol": 2.630367128196001,
+   "a": -0.6500204156350303,
+   "fit": [
+    0.74,
+    4.0,
+    19.1
+   ]
+  }
+ },
+ "Q": {
+  "c": 11.006824225338931,
+  "xi": [
+   0.52,
+   2.03,
+   4.62
+  ],
+  "f_obs": [
+   0.06,
+   0.16,
+   0.29
+  ],
+  "f_fit": [
+   0.045,
+   0.156,
+   0.296
+  ]
+ },
+ "criteria": {
+  "improve": "surface-tension NaCl ratio 0.1/0.01 M toward 5.1, absolute K_i toward the data (log RMS over DI, 0.01, 0.1 M NaCl, 0.01 M CaCl2)",
+  "no_regression": "trace tests (Li 2021 six ratios, Lyu 2020 pH series, Lyu salt series, 10/1 mM prediction, Buckley Triton) change by less than 10% or move toward the data",
+  "frozen": "Gm, a and c fixed here from MD only; K0 and site constants as registered; no refit to PFAS data"
+ }
+}

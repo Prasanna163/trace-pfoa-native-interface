@@ -1,0 +1,20 @@
+; M2 production: one linear PFOA + Na+ in water slab, 150 ns, NVT at 298.15 K, LJ-PME (protocol setting)
+integrator      = md
+dt              = 0.002
+nsteps          = 5000000
+nstxout-compressed = 5000       ; every 10 ps
+nstenergy       = 5000
+nstlog          = 50000
+cutoff-scheme   = Verlet
+coulombtype     = PME
+rcoulomb        = 1.2
+vdwtype         = PME           ; LJ-PME
+rvdw            = 1.2
+DispCorr        = no
+pbc             = xyz
+tcoupl          = v-rescale
+tc-grps         = System
+tau-t           = 0.5
+ref-t           = 298.15
+constraints     = h-bonds
+gen-vel         = no

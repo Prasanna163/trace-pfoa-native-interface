@@ -1,0 +1,4 @@
+[ moleculetype ]
+CA  1
+[ atoms ]
+1  Ca_ff  1  CA  CA  1  2.0  40.080

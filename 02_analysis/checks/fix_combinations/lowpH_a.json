@@ -1,0 +1,27 @@
+{
+ "Gm": 2.47e-06,
+ "a_by_member": {
+  "E1 Creux": 1.9894697421811498,
+  "E2 Yang": 1.9416767580694754,
+  "E3 Takahashi+Najafi": 1.9278236564229516,
+  "E4 all labs": 1.9894697421811498
+ },
+ "all": {
+  "2.47|intrinsic|E1 Creux": 1.9894697421811498,
+  "2.47|intrinsic|E2 Yang": 1.9416767580694754,
+  "2.47|intrinsic|E3 Takahashi+Najafi": 1.9278236564229516,
+  "2.47|intrinsic|E4 all labs": 1.9894697421811498,
+  "2.47|apparent|E1 Creux": 1.9894697421811498,
+  "2.47|apparent|E2 Yang": 1.9894697421811498,
+  "2.47|apparent|E3 Takahashi+Najafi": 1.9894697421811498,
+  "2.47|apparent|E4 all labs": 1.9894697421811498,
+  "2.63|intrinsic|E1 Creux": 1.9896594829779195,
+  "2.63|intrinsic|E2 Yang": 1.9647934123142188,
+  "2.63|intrinsic|E3 Takahashi+Najafi": 1.947816179479579,
+  "2.63|intrinsic|E4 all labs": 1.989448005360935,
+  "2.63|apparent|E1 Creux": 1.9894697421811498,
+  "2.63|apparent|E2 Yang": 1.9894697421811498,
+  "2.63|apparent|E3 Takahashi+Najafi": 1.9894697421811498,
+  "2.63|apparent|E4 all labs": 1.9894697421811498
+ }
+}
