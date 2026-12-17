@@ -14,6 +14,7 @@ The folders mirror the working project, so every script runs from its own folder
 | `02_analysis/checks/fix_combinations/` | The minimal model and the combination grid (`coh_q.py`, `combos.py`, `le_massaction.py`); `combos_results.json` holds every number used |
 | `02_analysis/checks/trace_paper/` | `trace_numbers.py` recomputes every trace number in the paper with the minimal model (output in `trace_numbers.txt` and `.json`) |
 | `02_analysis/checks/na_gap_checks/`, `hybrid_high_conc/`, `calcium_datasets/` | Sodium checks, the hybrid bracket (Supporting Information only) and the calcium surface-tension tests |
+| `02_analysis/checks/neutral_md/` | Lateral structure (rafts) of the neutral PFOA monolayers against the anionic one (`raft_analysis.py`, `raft_summary.txt`) |
 | `05_findings/` | Data read from published figures and tables (bubble zeta potentials, PFOA coefficients, surface tension), each with its source |
 | `07_manuscript/` | Figure scripts (`v08/` for figures carried over, `v1.0_est/figures_src/` for the new ones) |
 | `15_simulations/setup/` | GROMACS set-up, queue and analysis scripts, `.mdp` files and the TIP4P/2005 topology |

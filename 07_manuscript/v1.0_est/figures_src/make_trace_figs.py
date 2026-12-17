@@ -1,7 +1,7 @@
 """v1.0 ES&T figures that use the minimal model (17 Dec 2026):
   fig_headline.pdf  a: nine unseen trace ratios, measured vs predicted (A, B, C minimal); b: high-coverage tension check
   fig_parity_min.pdf  a: bubble zeta parity (calibration only, unchanged); b: PFOA K parity, minimal model
-  toc_graphic.pdf/.tif  TOC draft, 3.25 x 1.75 in
+  toc_graphic.pdf/.tif  TOC graphic, 3.25 x 1.75 in
 Numbers come from 02_analysis/checks/fix_combinations (combos.py, combos_results.json) and
 02_analysis/checks/trace_paper/trace_numbers.py.  Nothing is fitted here."""
 import os, sys, json, runpy
@@ -80,7 +80,7 @@ for nm, col, mk, items in SETS:
 a.set(xscale="log", yscale="log", xlim=(0.2, 800), ylim=(0.5, 20), xlabel="ionic strength of added salt (mM; 0 plotted at 0.3)",
       ylabel="model under-adsorption factor\n(concentration for 10 mN m$^{-1}$, model/measured)")
 plain(a); a.legend(loc="upper left", fontsize=6.8)
-a.set_title("Above 1 mg/L: Ca$^{2+}$ described, Na$^+$ not", loc="left", fontsize=8.5)
+a.set_title("Above 1 mg L$^{-1}$: Ca$^{2+}$ described, Na$^+$ not", loc="left", fontsize=8.5)
 tag(a, "b")
 fig.tight_layout(w_pad=2.0)
 fig.savefig(os.path.join(OUT, "fig_headline.pdf")); fig.savefig(os.path.join(OUT, "fig_headline.png"), dpi=200); plt.close(fig)
@@ -138,30 +138,33 @@ tag(a, "b")
 fig.tight_layout(w_pad=2.0)
 fig.savefig(os.path.join(OUT, "fig_parity_min.pdf")); fig.savefig(os.path.join(OUT, "fig_parity_min.png"), dpi=200); plt.close(fig)
 
-# ------------------------------------------------------------------ TOC draft (3.25 x 1.75 in)
+# ------------------------------------------------------------------ TOC graphic (3.25 x 1.75 in, sans-serif 6-8 pt)
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7})
 fig = plt.figure(figsize=(3.25, 1.75))
 s = fig.add_axes([0.0, 0.0, 0.5, 1.0]); s.set_xlim(0, 1); s.set_ylim(0, 1); s.axis("off")
 th = np.linspace(np.pi * 0.08, np.pi * 0.92, 200)
-s.fill_between(0.5 + 0.62 * np.cos(th), 0.12 + 0.62 * np.sin(th) - 0.0, 1.2, color="#E0F2FE", lw=0)
+s.fill_between(0.5 + 0.62 * np.cos(th), 0.12 + 0.62 * np.sin(th), 1.0, color="#E0F2FE", lw=0)
 s.plot(0.5 + 0.62 * np.cos(th), 0.12 + 0.62 * np.sin(th), color="#0369A1", lw=1.2)
-s.text(0.5, 0.86, "air", ha="center", fontsize=7, color="#0369A1"); s.text(0.5, 0.06, "water", ha="center", fontsize=7, color="#0369A1")
-for t in np.linspace(np.pi * 0.18, np.pi * 0.82, 6):
-    s.text(0.5 + 0.58 * np.cos(t), 0.12 + 0.58 * np.sin(t), "−", ha="center", va="center", fontsize=8, color="#DC2626", fontweight="bold")
-for x, y in ((0.18, 0.32), (0.42, 0.5), (0.74, 0.38), (0.6, 0.24)):
-    s.text(x, y, "+", ha="center", va="center", fontsize=6.5, color="#2563EB")
-t0 = np.pi * 0.5; hx, hy = 0.5 + 0.55 * np.cos(t0), 0.12 + 0.55 * np.sin(t0)
-s.plot([hx, hx], [hy, hy + 0.22], color="#374151", lw=2.2, solid_capstyle="round")
-s.plot(hx, hy - 0.01, "o", color="#DC2626", ms=4.5); s.text(hx + 0.05, hy + 0.12, "PFOA", fontsize=6.5, color="#374151")
-s.text(0.5, 0.15, "native charge sets $K_\\mathrm{i}$\nat trace PFAS", ha="center", fontsize=6.5, color="#111827")
-p = fig.add_axes([0.62, 0.25, 0.35, 0.65])
+s.text(0.06, 0.9, "air (bubble)", ha="left", fontsize=7, color="#0369A1")
+for t in (0.2, 0.3, 0.4, 0.6, 0.7, 0.8):
+    t *= np.pi
+    s.text(0.5 + 0.565 * np.cos(t), 0.12 + 0.565 * np.sin(t), "−", ha="center", va="center", fontsize=8, color="#DC2626", fontweight="bold")
+for x, y in ((0.14, 0.43), (0.86, 0.43), (0.3, 0.5), (0.7, 0.5)):
+    s.text(x, y, "+", ha="center", va="center", fontsize=7, color="#2563EB")
+hx, hy = 0.5, 0.12 + 0.62
+s.plot([hx, hx], [hy + 0.03, hy + 0.2], color="#374151", lw=2.2, solid_capstyle="round")
+s.plot(hx, hy, "o", color="#DC2626", ms=4.5, zorder=3); s.text(hx + 0.05, hy + 0.1, "PFOA", fontsize=6.5, color="#374151")
+s.text(0.5, 0.2, "water", ha="center", fontsize=7, color="#0369A1")
+s.text(0.5, 0.03, "native charge sets $K_\\mathrm{i}$ at trace PFAS", ha="center", fontsize=6.5, color="#111827")
+p = fig.add_axes([0.62, 0.27, 0.27, 0.62])
 cs = np.logspace(-0.5, 2, 30)
 for pH, col in ((7.0, C_MIN), (5.6, C_B)):
     a = np.array([[Ktr(mn, 1e-3, c, pH) / Ktr(mn, 1e-3, 1.0, pH) for mn in MEM] for c in cs])
     p.fill_between(cs, a.min(1), a.max(1), color=col, alpha=0.35, lw=0); p.plot(cs, np.sqrt(a.min(1) * a.max(1)), color=col, lw=1)
-    p.text(cs[-1] * 1.05, np.sqrt(a.min(1) * a.max(1))[-1], f"pH {pH:g}", fontsize=6, color=col, va="center")
-p.set(xscale="log", yscale="log"); p.set_xlabel("NaCl (mM)", fontsize=6.5); p.set_ylabel("$K_\\mathrm{i}$ / $K_\\mathrm{i}$(1 mM)", fontsize=6.5)
-p.tick_params(labelsize=6); plain(p); p.spines[["top", "right"]].set_visible(False)
+    p.text(cs[-1] * 1.15, np.sqrt(a.min(1) * a.max(1))[-1], f"pH {pH:g}", fontsize=6, color=col, va="center")
+p.set(xscale="log", yscale="log"); p.set_xlabel("NaCl (mM)", fontsize=6.5); p.set_ylabel("$K_\\mathrm{i}$ relative to 1 mM", fontsize=6.5, labelpad=1)
+p.set_title("trace PFOA on bubbles", fontsize=6.5, loc="left")
+p.tick_params(labelsize=6); plain(p, "y"); p.set_xticks([1, 10, 100]); p.set_xticklabels(["1", "10", "100"]); p.spines[["top", "right"]].set_visible(False)
 fig.savefig(os.path.join(OUT, "toc_graphic.pdf")); fig.savefig(os.path.join(OUT, "toc_graphic.png"), dpi=300)
 fig.savefig(os.path.join(OUT, "toc_graphic.tif"), dpi=300, pil_kwargs={"compression": "tiff_lzw"}); plt.close(fig)
 print("done")

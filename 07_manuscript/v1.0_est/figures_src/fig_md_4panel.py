@@ -26,10 +26,11 @@ if os.path.exists(_f):
     _r = [l.split() for l in open(_f).read().splitlines() if re.match(r"^N\\d\\d ", l)]
     if _r:
         _a[1, 1].errorbar([float(x[1]) for x in _r], [float(x[3]) for x in _r], yerr=[float(x[4]) for x in _r],
-                          fmt="^", color="#0f766e", ms=4, capsize=2, label="neutral PFOA")
-        _a[1, 1].set_ylim(0, max(21, 1.1 * max(float(x[3]) for x in _r)))
+                          fmt="^", color="#0f766e", ms=4, capsize=2, label="neutral PFOA (10 ns)")
+        _a[1, 1].set_ylim(min(-9, 1.2 * min(float(x[3]) - float(x[4]) for x in _r)), max(29, 1.1 * max(float(x[3]) for x in _r)))
+        _a[1, 1].axhline(0, color="0.6", lw=0.6, zorder=0)
         _a[1, 1].set_xlim(-0.05, max(2.6, 1.05 * max(float(x[1]) for x in _r)))
-        _a[1, 1].legend(frameon=False, loc="upper left")
+        _a[1, 1].legend(frameon=False, loc="upper left", fontsize=7, handlelength=1.6, labelspacing=0.3)
 '''
 src = src.replace("NEUTRAL_HOOK", neutral)
 g = {"__file__": os.path.join(SET, "45_md_figure.py"), "__name__": "__main__", "OUTD": OUTD}

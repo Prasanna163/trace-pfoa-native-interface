@@ -1,0 +1,9 @@
+cluster cutoff 0.65 nm on head carbons (lateral, periodic); cover = fraction of 0.3 nm cells holding PFOA
+late = second half of the analysed window (neutral 6-10 ns, anion 11-20 ns)
+run   kind         N/face  largest(early) largest(late) clusters(late) cover(late)  gamma 1st/2nd half (mN/m)
+N09   neutral          9   0.38          0.37            5.8         0.22        68.55 / 64.21
+N16   neutral         16   0.43          0.44            7.7         0.36        71.88 / 58.85
+N25   neutral         25   0.40          0.45            8.1         0.52        66.87 / 74.15
+N36   neutral         36   0.55          0.60            6.8         0.67        69.22 / 75.69
+N49   neutral         49   0.63          0.64            7.6         0.88        63.62 / 71.37
+C36   anion, Na+      36   0.15          0.16           20.1         0.75        52.70 / 45.19

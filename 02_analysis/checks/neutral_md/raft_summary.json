@@ -1,0 +1,74 @@
+{
+ "N09": {
+  "kind": "neutral",
+  "per_face": 9,
+  "largest_early": 0.3819444444444444,
+  "largest_late": 0.37037037037037035,
+  "nclust_late": 5.833333333333333,
+  "cover_late": 0.2211371527777778,
+  "tension_halves": [
+   68.55490374675,
+   64.20735522992518
+  ]
+ },
+ "N16": {
+  "kind": "neutral",
+  "per_face": 16,
+  "largest_early": 0.4296875,
+  "largest_late": 0.4409722222222222,
+  "nclust_late": 7.666666666666667,
+  "cover_late": 0.3624131944444444,
+  "tension_halves": [
+   71.882419286,
+   58.854231692768074
+  ]
+ },
+ "N25": {
+  "kind": "neutral",
+  "per_face": 25,
+  "largest_early": 0.4,
+  "largest_late": 0.4488888888888889,
+  "nclust_late": 8.11111111111111,
+  "cover_late": 0.5173611111111112,
+  "tension_halves": [
+   66.866930751625,
+   74.14627734788029
+  ]
+ },
+ "N36": {
+  "kind": "neutral",
+  "per_face": 36,
+  "largest_early": 0.5538194444444444,
+  "largest_late": 0.6003086419753086,
+  "nclust_late": 6.833333333333333,
+  "cover_late": 0.6744791666666666,
+  "tension_halves": [
+   69.21618751575,
+   75.6927166862843
+  ]
+ },
+ "N49": {
+  "kind": "neutral",
+  "per_face": 49,
+  "largest_early": 0.6313775510204082,
+  "largest_late": 0.6417233560090703,
+  "nclust_late": 7.611111111111111,
+  "cover_late": 0.8849826388888888,
+  "tension_halves": [
+   63.615071686374996,
+   71.36840763802992
+  ]
+ },
+ "C36": {
+  "kind": "anion, Na+",
+  "per_face": 36,
+  "largest_early": 0.15046296296296297,
+  "largest_late": 0.16447368421052627,
+  "nclust_late": 20.07894736842105,
+  "cover_late": 0.7530838815789473,
+  "tension_halves": [
+   52.697056961,
+   45.194725941810916
+  ]
+ }
+}
